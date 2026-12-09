@@ -101,3 +101,6 @@ The app's custom API builder also supports `GET`, `POST`, `PUT`, and `DELETE`. A
 - API networking dependencies: Retrofit and OkHttp.
 - Sample catalog definitions and example payloads: `app/src/main/java/com/example/data/catalog/SatApiCatalog.kt`.
 - Firestore data model blueprint: `firebase-blueprint.json`.
+
+-----
+  **SAT Limited ©2026**
